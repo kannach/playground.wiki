@@ -4,7 +4,7 @@ Quite often the applications using Mongo as a DB, needs to implement features li
 
 # solution
 
-Elasticsearch docker image
+**Elasticsearch docker image**
 
 run mongo in container & mean app
 docker run --restart=always --name mongo-rnd -p 27017:27017 -v /opt/mongo_rnd:/data/db -d mongo:3.2.9 --auth
